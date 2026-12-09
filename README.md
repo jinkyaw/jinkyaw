@@ -1,6 +1,6 @@
 # Ajinkya Wankhade
 
-**Staff Software Engineer · Building AI platforms that real teams use in production**
+**Staff Software Engineer · Building AI platforms that real teams use in production**<br>
 MCP · AI Agents · Full-stack (TypeScript, React, Python) · Pune, India
 
 [LinkedIn](https://www.linkedin.com/in/ajinkya-wankhade90) · [Portfolio](https://jinkyaw.github.io/ajinkya.wankhade/) · [Medium](https://medium.com/@ajinkyawankhade) · [Email](mailto:ajinkyawankhade90@gmail.com)
@@ -35,7 +35,7 @@ Every project ships with tests, evals and a README that's honest about its limit
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
 
-**AI:** MCP · tool calling · Vercel AI SDK · streaming · agent evals
+**AI:** MCP · tool calling · Vercel AI SDK · streaming · agent evals<br>
 **Learning now:** Go · AWS · Kubernetes · LLM serving
 
 ## Let's talk
